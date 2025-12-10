@@ -1,0 +1,20 @@
+Policy Number: POL-98765
+Policyholder Name: Sai
+Policy Effective Dates: 01/01/2025 to 31/12/2025
+
+Incident Date: 10/12/2025
+Incident Time: 22:15
+Incident Location: Bangalore
+Incident Description: Reported injury in a staged-looking accident with inconsistent witness statements.
+
+Claimant: Sai
+Third Parties: One other driver
+Contact Details: 9876500000
+
+Asset Type: Car
+Asset ID: KA01CD5678
+Estimated Damage: 80,000
+
+Claim Type: injury
+Attachments: none
+Initial Estimate:

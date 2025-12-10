@@ -1,0 +1,40 @@
+Policy Number: POL-55555
+Policyholder Name: Anil Kumar
+Policy Effective Dates: 01/01/2025 to 31/12/2025
+
+Incident Date: 15/12/2025
+Incident Time: 11:00
+Incident Location: Chennai
+Incident Description: The claimant suffered minor injuries in a low-speed two-wheeler accident.
+
+Claimant: Anil Kumar
+Third Parties: One pedestrian
+Contact Details: 9998887776
+
+Asset Type: Bike
+Asset ID: TN09XY4321
+Estimated Damage: 12,000
+
+Claim Type: injury
+Attachments: medical report, photos
+Initial Estimate: 12,000
+Policy Number: POL-55555
+Policyholder Name: Anil Kumar
+Policy Effective Dates: 01/01/2025 to 31/12/2025
+
+Incident Date: 15/12/2025
+Incident Time: 11:00
+Incident Location: Chennai
+Incident Description: The claimant suffered minor injuries in a low-speed two-wheeler accident.
+
+Claimant: Anil Kumar
+Third Parties: One pedestrian
+Contact Details: 9998887776
+
+Asset Type: Bike
+Asset ID: TN09XY4321
+Estimated Damage: 12,000
+
+Claim Type: injury
+Attachments: medical report, photos
+Initial Estimate: 12,000
